@@ -77,8 +77,8 @@ button:focus-visible,input:focus-visible{outline:2px solid #16605d}
  #score-head svg{width:15px;height:15px}
  #scores li{min-height:16px;gap:3px}
  #scores li:nth-child(n+4):not(.me){display:none}
- #hp{top:calc(max(8px,env(safe-area-inset-top)) + 46px);right:max(10px,env(safe-area-inset-right));font-size:12px;padding:5px 9px}
- #buffs{top:calc(max(8px,env(safe-area-inset-top)) + 74px);right:max(10px,env(safe-area-inset-right))}
+ #play #hp{top:calc(max(8px,env(safe-area-inset-top)) + 46px);right:max(10px,env(safe-area-inset-right));font-size:12px;padding:5px 9px}
+ #play #buffs{top:calc(max(8px,env(safe-area-inset-top)) + 74px);right:max(10px,env(safe-area-inset-right))}
  #buffs span{font-size:11px;padding:3px 5px}
  #toast{top:19%;font-size:13px;max-width:75%;padding:8px 12px}
  .tag{font-size:11px}
@@ -104,6 +104,10 @@ button:focus-visible,input:focus-visible{outline:2px solid #16605d}
 @media(pointer:fine){#play{cursor:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA4UlEQVR42u2VLQ6DMBTH0XiuAAkSgcJyBfR8D4CcnsPsAku4wnT95ERdD7KQsP6SCoLYJkrKyPsnLy/vo3mfbZNEIBAI/hF5nmeOCkeVo9pz5GzrwKmj0lHbNM1JKXXu+/4CR0bv7elWwam0G4bhqrW+G2Me1tonHBk9du+Xhk6AyrpxHG8EnabpNS+AjB67T6IMPfOWCgkyfwB234k22E6wYMyYNq8rXwM7fn4nilAJVCwas55/AH74cy5UAjXb/q39yzHgz7nDdCD6DsS9BdHfgV28hNH/gl38hgKB4JB4A9r50KRROlL+AAAAAElFTkSuQmCC") 16 16,default}}
 @media(max-height:660px) and (orientation:portrait){#menu{padding-bottom:max(1vh,env(safe-area-inset-bottom))}#controls{gap:5px}#solo{min-height:30px}#name,#tabs button{min-height:36px}}
 @media(orientation:landscape) and (max-height:620px){#menu{grid-template-columns:53% 47%;grid-template-rows:auto minmax(0,1fr)}#controls{grid-column:2;grid-row:1 / 3;align-self:center;gap:7px}h1{font-size:min(10vw,13vh)}#shade{background:linear-gradient(90deg,transparent 32%,#0b214bef 94%)}#tabs button{min-height:34px}#solo{min-height:32px}}
+@media(max-width:600px){
+ #toast{top:19%;font-size:13px;max-width:75%;padding:8px 12px}
+ .tag{font-size:11px}
+}
 </style></head><body>
 <canvas id="view"></canvas>
 <audio id="menu-music" src="./music.m4a?v=snowflakes-fade" preload="auto" loop hidden></audio>
